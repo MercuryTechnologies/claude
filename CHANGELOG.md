@@ -1,3 +1,8 @@
+1.5.1:
+
+- Allow `aeson` 2.3, `containers` 0.8, `http-api-data` 0.7, `http-client-tls`
+  0.4 and `time` 1.15
+
 1.5.0:
 
 - Add Claude 5 Messages API support:
