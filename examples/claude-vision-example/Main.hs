@@ -37,7 +37,7 @@ main = do
 
     -- Create message with image
     MessageResponse{ content } <- createMessage _CreateMessage
-        { model = "claude-sonnet-4-5-20250929"
+        { model = "claude-sonnet-5"
         , messages =
             [ Message
                 { role = User

@@ -104,7 +104,7 @@ jsonOutputsExample createMessage = do
     Text.IO.putStrLn "\nExtracting structured data..."
 
     response <- createMessage Messages._CreateMessage
-        { Messages.model = "claude-sonnet-4-5-20250929"
+        { Messages.model = "claude-sonnet-5"
         , Messages.messages = [message]
         , Messages.max_tokens = 1024
         , Messages.output_config = Just (Messages.jsonSchemaConfig outputSchema)
@@ -173,7 +173,7 @@ strictToolUseExample createMessage = do
     Text.IO.putStrLn "Asking Claude to search for flights with strict tool validation..."
 
     response <- createMessage Messages._CreateMessage
-        { Messages.model = "claude-sonnet-4-5-20250929"
+        { Messages.model = "claude-sonnet-5"
         , Messages.messages = [message]
         , Messages.max_tokens = 1024
         , Messages.tools = Just [Tool.inlineTool flightSearchTool]

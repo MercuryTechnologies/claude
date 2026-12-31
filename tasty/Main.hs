@@ -49,7 +49,7 @@ main = do
 
     key <- Environment.getEnv "ANTHROPIC_KEY"
 
-    let model = "claude-sonnet-4-5-20250929"
+    let model = "claude-sonnet-5"
     let version = Just "2023-06-01"
     let Methods{..} = V1.makeMethods clientEnv (Text.pack key) version
 

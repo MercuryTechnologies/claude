@@ -84,7 +84,7 @@ main = do
     Text.IO.putStrLn "Sending initial request with weather tool..."
 
     firstResponse <- createMessage Messages._CreateMessage
-        { Messages.model = "claude-sonnet-4-5-20250929"
+        { Messages.model = "claude-sonnet-5"
         , Messages.messages = [initialMessage]
         , Messages.max_tokens = 1024
         , Messages.tools = Just [Tool.inlineTool weatherTool]
@@ -127,7 +127,7 @@ main = do
                     }
 
             finalResponse <- createMessage Messages._CreateMessage
-                { Messages.model = "claude-sonnet-4-5-20250929"
+                { Messages.model = "claude-sonnet-5"
                 , Messages.messages = [initialMessage, assistantMessage, userToolResults]
                 , Messages.max_tokens = 1024
                 , Messages.tools = Just [Tool.inlineTool weatherTool]
