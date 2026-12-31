@@ -1,22 +1,5 @@
 {
   "nodes": {
-    "all-cabal-hashes": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1765830328,
-        "narHash": "sha256-oMUKke+3uWTWtmm7X3Y5ufhmXsD7J48kbgqQYhnpYHM=",
-        "owner": "commercialhaskell",
-        "repo": "all-cabal-hashes",
-        "rev": "c65ae83761413e88bd2d11b04cc75f791f3b0f90",
-        "type": "github"
-      },
-      "original": {
-        "owner": "commercialhaskell",
-        "ref": "hackage",
-        "repo": "all-cabal-hashes",
-        "type": "github"
-      }
-    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -50,7 +33,6 @@
     },
     "root": {
       "inputs": {
-        "all-cabal-hashes": "all-cabal-hashes",
         "flake-utils": "flake-utils",
         "nixpkgs": "nixpkgs"
       }

@@ -1,10 +1,4 @@
-{ inputs.all-cabal-hashes = {
-    url = "github:commercialhaskell/all-cabal-hashes/hackage";
-
-    flake = false;
-  };
-
-  outputs = { all-cabal-hashes, flake-utils, nixpkgs, self }:
+{ outputs = { flake-utils, nixpkgs, self }:
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = import nixpkgs {
@@ -35,8 +29,6 @@
         }
     ) // {
       overlays.default = self: super: {
-        inherit all-cabal-hashes;
-
         haskellPackagesCustom = self.haskellPackages.override (old: {
           overrides =
             let
