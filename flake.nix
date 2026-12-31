@@ -7,10 +7,8 @@
   outputs = { all-cabal-hashes, flake-utils, nixpkgs, self }:
     flake-utils.lib.eachDefaultSystem (system:
       let
-        config.allowUnfree = true;
-
         pkgs = import nixpkgs {
-          inherit config system;
+          inherit system;
 
           overlays = [ self.overlays.default ];
         };
@@ -28,13 +26,6 @@
               pkgs.stylish-haskell
               pkgs.zlib
               pkgs.pkg-config
-
-              (pkgs.vscode-with-extensions.override {
-                vscodeExtensions = [
-                  pkgs.vscode-extensions.haskell.haskell
-                  pkgs.vscode-extensions.justusadam.language-haskell
-                ];
-              })
             ];
 
             withHoogle = true;
