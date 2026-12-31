@@ -29,7 +29,7 @@
 --     text <- Text.IO.`Data.Text.IO.getLine`
 --
 --     `Claude.V1.Messages.MessageResponse`{ `Claude.V1.Messages.content` } <- createMessage `Claude.V1.Messages._CreateMessage`
---         { `Claude.V1.Messages.model` = \"claude-sonnet-4-20250514\"
+--         { `Claude.V1.Messages.model` = \"claude-sonnet-5\"
 --         , `Claude.V1.Messages.messages` =
 --             [ `Claude.V1.Messages.Message`
 --                 { `Claude.V1.Messages.role` = `Claude.V1.Messages.User`

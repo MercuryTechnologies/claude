@@ -97,7 +97,7 @@ main = do
         Text.IO.putStrLn $ "--- Turn " <> Text.pack (show (iteration + 1)) <> " ---"
 
         response <- createMessage Messages._CreateMessage
-            { Messages.model = "claude-sonnet-4-5-20250929"
+            { Messages.model = "claude-sonnet-5"
             , Messages.messages = Vector.fromList messages
             , Messages.max_tokens = 4096
             , Messages.tools = Just tools

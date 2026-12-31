@@ -65,7 +65,7 @@ Claude.Prelude         -- Internal: JSON helpers (aesonOptions), re-exports
 ```haskell
 -- Use default records and override fields
 createMessage _CreateMessage
-    { model = "claude-sonnet-4-5-20250929"
+    { model = "claude-sonnet-5"
     , messages = [Message{ role = User, content = [textContent "Hello"] }]
     , max_tokens = 1024
     }

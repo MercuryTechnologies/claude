@@ -135,7 +135,7 @@ main = do
     Text.IO.putStrLn $ "Using " <> Text.pack (show (length tools)) <> " tools (with deferred loading)"
 
     response <- createMessage Messages._CreateMessage
-        { Messages.model = "claude-sonnet-4-5-20250929"
+        { Messages.model = "claude-sonnet-5"
         , Messages.messages = [message]
         , Messages.max_tokens = 1024
         , Messages.tools = Just tools
